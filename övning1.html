@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Garage</title>
+    <link rel="stylesheet" href="garage-flex.css">
+</head>
+<body>
+    <style>
+        h1 {
+            color:deepskyblue;
+        }
+        .garage-container{ 
+            display: flex; 
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;            
+            flex-direction: column;  
+            background-color:darkslategrey;
+            padding-bottom: 20px;
+            padding-left: 10px;
+            padding-right: 10px;
+            border-radius: 10px;    
+            
+        }
+        .garage-floor {            
+            display: flex;            
+            justify-content: center;
+            background-color:slategray;
+            border-radius: 10px;            
+            padding: 10px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            gap: 10px;            
+        }
+        .parking-spot{  
+            display: flex;
+            justify-content: center;
+            align-items: center;          
+            border-style: dashed;            
+            border-radius: 10%;
+            border-color: orange;            
+            width: 186.5px; /* max-width is 800 --> (800px - 3*10px gap - 4×6px border) / 4*/
+            height: 75px;            
+        }
+    </style>
+
+    <div class="garage-container">
+        <h1>Flexbox Parkeringsgarage</h1>
+        
+        <div class="garage-floor">
+            <div class="parking-spot"><span class="car red">🚗</span></div>
+            <div class="parking-spot"><span class="car blue">🚗</span></div>
+            <div class="parking-spot"><span class="car green">🚗</span></div>
+            <div class="parking-spot"><span class="car yellow">🚗</span></div>
+            <div class="parking-spot"><span class="car red">🚗</span></div>
+            <div class="parking-spot"><span class="car blue">🚗</span></div>
+            <div class="parking-spot"><span class="car green">🚗</span></div>
+            <div class="parking-spot"><span class="car yellow">🚗</span></div>
+        </div>
+    </div>
+
+</body>
+</html>
