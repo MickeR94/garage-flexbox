@@ -16,5 +16,8 @@ thanks to `flex-wrap`.
 ![Full sized window](screenshots/img1)
 This image shows the web page with a full size window.
 
+
+
 ![Minimized window](screenshots/img2)
+
 This image shows the web page when the window is minimized.
